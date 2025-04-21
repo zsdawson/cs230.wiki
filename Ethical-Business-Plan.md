@@ -3,9 +3,11 @@
 **Group 9: Lucero Garcia Magallanes, Isaac Tomtania, Abbas Zaidi, and Zachary Dawson**
 
 **1. Ethical Business Plan:**
+
 _1A. Company Name:_ Digital Bridges
 
 _1B. Long Term Vision Statement:_
+
 Digital Bridges is driven by a transformative vision to empower the next generation of programmers while uplifting nonprofit organizations worldwide. Our long-term goals encompass fostering a thriving ecosystem where aspiring software developers gain invaluable real-world experience through volunteer work, and nonprofits receive the technical expertise they need to amplify their social impact. We aim to expand digital accessibility for charitable organizations and champion innovation in tech-based solutions for the nonprofit sector. Over the next decade, Digital Bridges aspires to become the global standard for tech-focused volunteerism—positively transforming thousands of nonprofits, advancing the careers of millions of developers, and catalyzing lasting change in underprivileged communities across the globe.
 The inspiration for Digital Bridges came from the intersection of need and opportunity. This concept originated during a class discussion on social entrepreneurship, where the glaring digital divide faced by many nonprofits was underscored. Coupled with real-world experiences in the tech industry, it became evident that countless skilled professionals sought ways to contribute to meaningful causes yet lacked a structured platform to do so. Digital Bridges was born out of a desire to bridge this gap, creating a space where talent meets purpose and where innovation drives social good.
 Our purpose is deeply rooted in empowering communities and connecting volunteers with nonprofit organizations that need technical support. Guided by core values of inclusivity, continuous learning, and a steadfast commitment to social good, our mission is to foster collaborations that enable nonprofits to thrive in a digital world while providing developers with enriching, impactful opportunities. We envision a future where our platform becomes synonymous with the empowerment of nonprofits and the upskilling of developers, cultivating an enduring culture of collaboration and innovation.
