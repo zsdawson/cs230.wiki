@@ -1,6 +1,6 @@
 **CS230 Entrepreneurism & Ethics Project**
 
-**Group 9: Lucero Garcia Magallanes, Isaac Tomtania, Abbas Zaidi, and Zachary Dawson **
+**Group 9: Lucero Garcia Magallanes, Isaac Tomtania, Abbas Zaidi, and Zachary Dawson**
 
 **1. Ethical Business Plan:**
 _1A. Company Name:_ Digital Bridges
