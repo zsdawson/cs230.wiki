@@ -1,4 +1,4 @@
-**CS230 Entrepreneurism & Ethics Project **
+**CS230 Entrepreneurism & Ethics Project**
 
 **Group 9: Lucero Garcia Magallanes, Isaac Tomtania, Abbas Zaidi, and Zachary Dawson **
 
