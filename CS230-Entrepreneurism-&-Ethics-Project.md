@@ -1,4 +1,4 @@
-**Ethical Business Plan Part 1**
+**Ethical Business Plan**
 
 **Group 9: Lucero Garcia Magallanes, Isaac Tomtania, Abbas Zaidi, and Zachary Dawson**
 
